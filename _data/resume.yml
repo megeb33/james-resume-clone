@@ -8,22 +8,27 @@
 # both on the page and in the PDFs.
 
 contact:
-  name: "James Bruce"
-  phone: "(208) 371-2926"
-  email: "jbruce0226@gmail.com"
-  linkedin_display: "linkedin.com/in/james-w-bruce"
-  linkedin_url: "https://www.linkedin.com/in/james-w-bruce"
-  site_display: "jimna-h.github.io"
-  site_url: "https://jimna-h.github.io"
+  name: "Megan Bruce"
+  phone: "(208) 912-4929"
+  email: "meganbruce1223@gmail.com "
+  linkedin_display: "linkedin.com/in/megan-l-bruce/"
+  linkedin_url: "https://www.linkedin.com/in/megan-l-bruce/"
+  # site_display: "megeb33.github.io"
+  # site_url: "https://m3g3b33.github.io"
 
 education:
-  - degree: "B.S. in Statistics: Data Science"
-    date: "Apr 2027"
-    org: "Brigham Young University — Provo, UT"
+  - degree: "Licensed Massage Therapist"
+    date: "Sep 2024 – Jul 2025"
+    org: "Healing Mountain Massage School — Orem, UT"
     bullets:
-      - "Minors in Information Systems & Computer Science"
-      - "Winner, BYU Statistics Underclassmen Team Case Study Competition (2024)"
-      - "Member: Statistics Club Association, Data Science Association, AI in Business Society, C.S. Lewis Society"
+      - "Ask for a comprehensive list of classes"
+
+  - degree: "Specialty in Perinatal Care"
+    date: "Oct 2025"
+    org: "Mastering Perinatal Care, CE Course — Springville, UT"
+    bullets:
+      - "18 hours of advanced training in prenatal massage techniques, womb/infertility work, in-labor support, postpartum care, treatment planning, and business development for supporting perinatal clients."
+  
 
 # Relevant coursework — shows as a compact tag row under Education, in the
 # "Full history" view only (the one-page view matches the one-page PDF). Guidance: pick the 8-12 courses that map to
@@ -36,12 +41,10 @@ education:
 #   - Machine Learning
 
 skills:
-  - group: Programming
-    items: [Python, SQL, R, VBA, HTML, CSS, JavaScript]
-  - group: Tools & Platforms
-    items: [Excel, n8n, Zapier, Git, GitHub, Tableau, Unity, Typst, Postman API]
+  - group: Massage
+    items: [Perinatal massage care, Effective and ethical massage therapy techniques, Knowledge of massage indications and contraindications]
   - group: Professional
-    items: [Workflow Automation, Business Process Improvement, Data Modeling, SOP Documentation]
+    items: [Time management, Communication and collaboration, Passion for creating positive and supportive atmospheres]
 
 experience:
   - title: "Research Assistant — Dr. James Gaskin"
@@ -98,11 +101,6 @@ experience:
       - "Programmed a data-matching script cross-referencing monthly HR job-change reports against 300+ active liaisons, automating update flags and reducing manual review time"
       - "Authored SOPs and knowledge-base documentation that standardized record-handling processes, cutting onboarding and training time for liaisons and staff"
       - "Provided technical support to a network of 300+ campus record liaisons, serving as first point of contact for records-system troubleshooting"
-
-
-
-
-      
 
   - title: "Community Support Worker"
     date: "Jun 2023 – Aug 2023"
