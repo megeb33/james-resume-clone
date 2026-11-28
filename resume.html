@@ -1,0 +1,98 @@
+---
+layout: default
+title: Resume
+nav_active: resume
+description: "Résumé for James Bruce — education, skills, projects, and experience."
+---
+
+<header class="page-hero">
+    <div class="container px-4 px-lg-5">
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+            <div class="col-md-10 col-lg-9 col-xl-8">
+                <p class="eyebrow">Background</p>
+                <h1 class="page-title">Résumé</h1>
+                <p class="page-sub">Education, skills &amp; experience.</p>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="container px-4 px-lg-5 flex-grow-1">
+    <div class="row gx-4 gx-lg-5 justify-content-center">
+        <div class="col-md-10 col-lg-9 col-xl-8">
+
+            <!-- Top bar: one-page / full toggle + PDF download.
+                 The PDFs live in assets/. When you update your résumé, re-export
+                 from Google Docs and replace the files there (same names). -->
+            <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-4">
+                <div class="resume-toggle" role="group" aria-label="Résumé length">
+                    <button type="button" class="resume-toggle-btn active" data-view="short" aria-pressed="true">One-page</button>
+                    <button type="button" class="resume-toggle-btn" data-view="full" aria-pressed="false">Full history</button>
+                </div>
+                <a id="resumeDownload" class="btn btn-outline-primary btn-sm"
+                   href="assets/James-Bruce-Resume.pdf"
+                   data-short="assets/James-Bruce-Resume.pdf"
+                   data-full="assets/James-Bruce-Resume-Full.pdf" download>
+                    <i class="fas fa-download"></i> <span id="resumeDownloadLabel">Download PDF</span>
+                </a>
+            </div>
+
+            <div id="resumeContent" data-resume-view="short">
+
+                <section class="resume-section">
+                    <p class="eyebrow">Education</p>
+                    {% for edu in site.data.resume.education %}
+                    <div class="resume-item">
+                        <div class="resume-head">
+                            <h3 class="h4">{{ edu.degree | escape }}</h3>
+                            <span class="resume-date">{{ edu.date | escape }}</span>
+                        </div>
+                        <div class="resume-sub">{{ edu.org | escape }}</div>
+                        <ul>
+                            {% for bullet in edu.bullets %}<li>{{ bullet | escape }}</li>{% endfor %}
+                        </ul>
+                    </div>
+                    {% endfor %}
+                </section>
+
+                {% if site.data.resume.coursework %}
+                <!-- Full-history view only, to match the one-page PDF. -->
+                <section class="resume-section full-only">
+                    <p class="eyebrow">Relevant Coursework</p>
+                    <div class="tech-tags">
+                        {% for course in site.data.resume.coursework %}<span class="tech-tag">{{ course | escape }}</span>{% endfor %}
+                    </div>
+                </section>
+                {% endif %}
+
+                <section class="resume-section">
+                    <p class="eyebrow">Skills</p>
+                    {% for group in site.data.resume.skills %}
+                    <p class="skill-group">{{ group.group | escape }}</p>
+                    <div class="tech-tags">
+                        {% for item in group.items %}<span class="tech-tag">{{ item | escape }}</span>{% endfor %}
+                    </div>
+                    {% endfor %}
+                </section>
+
+                <section class="resume-section">
+                    <p class="eyebrow">Work &amp; Volunteer Experience</p>
+                    {% for job in site.data.resume.experience %}
+                    <div class="resume-item{% if job.full_only %} full-only{% endif %}">
+                        <div class="resume-head">
+                            <h3 class="h4">{{ job.title | escape }}</h3>
+                            <span class="resume-date">{{ job.date | escape }}</span>
+                        </div>
+                        <div class="resume-sub">{{ job.org | escape }}</div>
+                        <ul>
+                            {% for bullet in job.bullets %}<li>{{ bullet | escape }}</li>{% endfor %}
+                        </ul>
+                    </div>
+                    {% endfor %}
+                </section>
+
+            </div><!-- /#resumeContent -->
+
+        </div>
+    </div>
+</main>
